@@ -1,0 +1,93 @@
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.container h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 4em;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    margin: 5px 0px -50px;
+}
+.container article{
+    margin: 20px;
+}
+.container article a{
+    text-decoration: none;
+    color: #4285f4;
+    font-weight: 600;
+}
+
+.content {
+            display: flex;
+            gap: 20px; /* Space between table and form */
+            margin-top: 20px;
+            justify-content: space-evenly;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 50%;
+            
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            
+            
+        }
+
+        th {
+            background-color: #f4f4f4;
+            text-align: left;
+            
+        }
+
+        form {
+            background: #f9f9f9;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            width: 40%;
+        }
+
+        form input, form textarea, form button {
+            width: 90%;
+            padding: 8px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        form button {
+            background-color: #4285f4;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background-color: #3367d6;
+        }
+        footer {
+            text-align: center;
+            padding-top: -5px;
+            padding-bottom: 15px;
+            position: relative;
+            width: 50%;
+            text-align: center;
+            margin: auto;
+            font-size: 12px;
+            margin-top: 50px;
+            bottom:  0;
+        }
+
+        footer img {
+            width: 20px;
+            height: 20px;
+            margin-left: 10px;
+            margin-top: 10px;
+            margin-bottom: -5px;
+        }
